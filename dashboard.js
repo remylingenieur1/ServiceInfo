@@ -424,7 +424,7 @@
             Date.parse(run.run_started_at || run.created_at) >= weekAgo
         ).length;
         document.getElementById("deployment-week-count").textContent = String(deploymentsThisWeek);
-        renderRunHistory(monitorRuns.slice(0, 14));
+        renderRunHistory(monitorRuns);
     }
 
     function renderMonitorOutcomeChart(runs) {
